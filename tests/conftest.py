@@ -14,10 +14,10 @@ from homeassistant.util.json import json_loads
 # pylint: disable=redefined-outer-name
 
 
-@pytest.fixture(autouse=True)
-def auto_enable_custom_integrations(enable_custom_integrations):
-    """Enable custom integrations defined in the test dir."""
-    return
+# @pytest.fixture(autouse=True)
+# def auto_enable_custom_integrations(enable_custom_integrations):
+#     """Enable custom integrations defined in the test dir."""
+#     return
 
 
 @pytest.fixture
