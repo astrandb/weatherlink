@@ -2,6 +2,5 @@
   "name": "Weatherlink",
   "filename": "weatherlink.zip",
   "homeassistant": "2026.12.0b0",
-  "render_readme": true,
   "zip_release": true
 }
