@@ -1,6 +1,6 @@
 repos:
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.16.0
+    rev: v0.17.8
     hooks:
       - id: ruff
         args:
@@ -29,9 +29,9 @@ repos:
       - id: check-shebang-scripts-are-executable
 
   - repo: https://github.com/rbubley/mirrors-prettier
-    rev: v3.9.6
+    rev: v3.10.3
     hooks:
       - id: prettier
-        additional_dependencies:
-          - prettier@3.6.2
-          # - prettier-plugin-sort-json@4.1.1
+#        additional_dependencies:
+#          - prettier@3.6.2
+#          - prettier-plugin-sort-json@4.1.1
