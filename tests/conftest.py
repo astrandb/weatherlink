@@ -4,9 +4,9 @@ from collections.abc import Generator
 from unittest.mock import MagicMock, patch
 
 import pytest
-from pytest_homeassistant_custom_component.common import load_fixture
-from pytest_homeassistant_custom_component.syrupy import HomeAssistantSnapshotExtension
-from syrupy import SnapshotAssertion
+from pytest_homeassistant.common import load_fixture
+from pytest_homeassistant.syrupy import HomeAssistantSnapshotExtension
+from syrupy.assertion import SnapshotAssertion
 
 from homeassistant.core import HomeAssistant
 from homeassistant.util.json import json_loads

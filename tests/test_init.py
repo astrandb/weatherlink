@@ -4,7 +4,7 @@ from unittest.mock import MagicMock
 
 from aiohttp import ClientResponseError
 import pytest
-from pytest_homeassistant_custom_component.common import MockConfigEntry
+from pytest_homeassistant.common import MockConfigEntry
 
 from custom_components.weatherlink import async_unload_entry
 from custom_components.weatherlink.const import DOMAIN

@@ -3,9 +3,9 @@
 from http import HTTPStatus
 from typing import cast
 
-from pytest_homeassistant_custom_component.common import MockConfigEntry
-from pytest_homeassistant_custom_component.typing import ClientSessionGenerator
-from syrupy import SnapshotAssertion
+from pytest_homeassistant.common import MockConfigEntry
+from pytest_homeassistant.typing import ClientSessionGenerator
+from syrupy.assertion import SnapshotAssertion
 
 from custom_components.weatherlink.const import DOMAIN
 from homeassistant.config_entries import ConfigEntry
@@ -49,7 +49,7 @@ async def _get_diagnostics_for_config_entry(
         f"/api/diagnostics/config_entry/{config_entry.entry_id}"
     )
     assert response.status == HTTPStatus.OK
-    return cast(JsonObjectType, await response.json())
+    return cast("JsonObjectType", await response.json())
 
 
 async def get_diagnostics_for_config_entry(
@@ -59,4 +59,4 @@ async def get_diagnostics_for_config_entry(
 ) -> JsonObjectType:
     """Return the diagnostics config entry for the specified domain."""
     data = await _get_diagnostics_for_config_entry(hass, hass_client, config_entry)
-    return cast(JsonObjectType, data["data"])
+    return cast("JsonObjectType", data["data"])
